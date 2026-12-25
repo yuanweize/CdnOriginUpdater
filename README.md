@@ -6,6 +6,9 @@
 
 > 适用于将源站只对 CDN（EdgeOne）开放的场景，避免直接暴露源站。
 
+<p align="center"><a href="docs/assets/update-workflow.svg"><img src="docs/assets/update-workflow.svg" width="100%" alt="EdgeOne IP fetch, candidate comparison, locked atomic update and Nginx validation"></a></p>
+<p align="center"><sub>根据脚本源码绘制的更新与回滚流程。</sub></p>
+
 ## 特性
 
 - 原子化更新：先写临时文件，通过 Nginx 配置校验后再替换，失败自动回滚。

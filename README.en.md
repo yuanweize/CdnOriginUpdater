@@ -6,6 +6,9 @@ Fetch the latest EdgeOne egress IP ranges and generate an Nginx allowlist includ
 
 > Use this when your origin should only be reachable via the CDN (EdgeOne), keeping the origin closed to the public Internet.
 
+<p align="center"><a href="docs/assets/update-workflow.svg"><img src="docs/assets/update-workflow.svg" width="100%" alt="EdgeOne IP fetch, candidate comparison, locked atomic update and Nginx validation"></a></p>
+<p align="center"><sub>Source-derived update and rollback flow.</sub></p>
+
 ## Features
 
 - Atomic updates: write to a temp file, validate with `nginx -t`, then replace; automatic rollback on failure.
